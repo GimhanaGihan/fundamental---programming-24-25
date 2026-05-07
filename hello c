@@ -1,0 +1,9 @@
+/* greet.c */
+#include <stdio.h>
+
+int main(void) {
+    printf("Gimhana Gihan\n");
+    printf("SWT12345\n");
+    printf("ICT - Year 1\n");
+    return 0;
+}
